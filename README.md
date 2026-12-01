@@ -108,7 +108,6 @@ The technologies and tools I currently work and learn with. Each tile links to i
 
 <p>
   <sub><b>AI &AMP; AUTOMATION</b></sub><br>
-  <a href="https://www.anthropic.com/claude-code"><img src="./assets/tech/claude.svg" alt="Claude Code" width="84" height="92"></a>
   <a href="https://openai.com/codex"><img src="./assets/tech/codex.svg" alt="Codex" width="84" height="92"></a>
   <a href="https://cursor.com"><img src="./assets/tech/cursor.svg" alt="Cursor" width="84" height="92"></a>
 </p>
